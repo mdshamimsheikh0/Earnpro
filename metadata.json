@@ -1,0 +1,8 @@
+{
+  "name": "Remix PayFlow SMS Sync",
+  "description": "Automatically sync and verify official mobile banking SMS transactions to Supabase with offline support and admin review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
